@@ -12,7 +12,7 @@ I'm Mariia Opryshko, a marketer. This is where I collect tools for the tasks I r
 
 Your partner sent a screenshot instead of the original logo? This skill turns it into a clean SVG and a transparent PNG in color, white and black. If the picture isn't good enough, it says so and explains how to get a better one.
 
-[Download](https://github.com/opryshkom/marketing-ai-skills/raw/main/logo-rescue.zip) · [How to install](logo-rescue/docs/install-en.pdf) · [Which logos work (in Russian)](logo-rescue/docs/logo-requirements.pdf)
+[Download](https://github.com/opryshkom/marketing-ai-skills/raw/main/logo-rescue.zip) · [How to install](logo-rescue/docs/install-en.pdf) · [Which logos work](logo-rescue/docs/logo-requirements-en.pdf)
 
 ## Getting started
 
@@ -38,7 +38,7 @@ More skills are on the way. MIT license: use them and adapt them to your needs, 
 
 Партнёр прислал логотип скриншотом, а исходника нет? Скилл сделает из него чистый SVG и PNG с прозрачным фоном: цветной, белый и чёрный. Если картинка не годится, честно скажет об этом и объяснит, где взять хорошую.
 
-[Скачать](https://github.com/opryshkom/marketing-ai-skills/raw/main/logo-rescue.zip) · [Как установить](logo-rescue/docs/install-ru.pdf) · [Какой логотип подойдёт](logo-rescue/docs/logo-requirements.pdf)
+[Скачать](https://github.com/opryshkom/marketing-ai-skills/raw/main/logo-rescue.zip) · [Как установить](logo-rescue/docs/install-ru.pdf) · [Какой логотип подойдёт](logo-rescue/docs/logo-requirements-ru.pdf)
 
 ## Как начать
 
