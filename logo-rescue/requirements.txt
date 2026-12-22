@@ -1,0 +1,5 @@
+numpy
+opencv-python-headless
+scikit-image
+Pillow>=10.1
+cairosvg
